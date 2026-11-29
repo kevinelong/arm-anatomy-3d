@@ -16,10 +16,15 @@ items it said were visible but unlabelled (medial epicondyle, brachialis, brachi
   unique ids and a type each.
 - The page loads and renders off the local filesystem; orbit, zoom, both-direction selection and the label toggle are wired.
 
-## Next
+## Published, measured
 
-- **Publish**: `gh repo create kevinelong/arm-anatomy-3d --public`, then enable Pages on `main` (`/root`) so the page is
-  live at `https://kevinelong.github.io/arm-anatomy-3d/`.
+- Repository **`github.com/kevinelong/arm-anatomy-3d`**, public, `main` at `be1ae06`.
+- **Pages built** from `main` / root (`gh api repos/.../pages` → `status: built`).
+- **The live URL serves the file**: `https://kevinelong.github.io/arm-anatomy-3d/` → HTTP 200, and the served HTML carries
+  `<title>Upper arm &amp; shoulder anatomy — interactive` and `const VERSION = '0.1.1'`. A browser opened it and counted
+  18 list items.
+
+## Next
 - The model is hand-placed. A better version would separate the *geometry data* from the renderer so a second view (a real
   posterior projection) can be added without touching the drawing code.
 - No tests exist for the interaction itself — only for the file's invariants. A browser test would be the next honest step

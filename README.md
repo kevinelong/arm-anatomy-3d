@@ -11,7 +11,9 @@ check that keeps the page, this file and its own claims in agreement.
 It is an **illustrative model**: every muscle, tendon and bone is a volume I placed by hand from the descriptions in the
 conversation that produced it, not a traced anatomical plate. It is not a medical reference and must not be used as one.
 
-## Run it
+## Live, and locally
+
+**https://kevinelong.github.io/arm-anatomy-3d/** — published from `main` / root on GitHub Pages.
 
     start index.html          # Windows: opens in your browser
 
